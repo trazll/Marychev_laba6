@@ -1,0 +1,14 @@
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.exe
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.deps.json
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.runtimeconfig.json
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.dll
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.pdb
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfo.cs
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.dll
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\obj\Debug\net9.0\refint\ConsoleApp1.dll
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.pdb
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.genruntimeconfig.cache
+C:\Users\traz\Desktop\Marychev_laba6\ConsoleApp1\obj\Debug\net9.0\ref\ConsoleApp1.dll
